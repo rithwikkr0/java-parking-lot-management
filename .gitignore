@@ -1,0 +1,25 @@
+# Maven & build outputs
+target/
+*.war
+*.jar
+*.class
+
+# Local IDE & modernization extension hooks
+.github/modernize/
+.idea/
+.vscode/
+*.iml
+
+# Local runtime H2 database & audit logs
+*.mv.db
+*.trace.db
+*.log
+.mall-parking/
+
+# Local backup archives
+backup/
+
+# Environment overrides
+.env
+.env.*
+!.env.example
